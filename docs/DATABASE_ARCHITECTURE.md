@@ -69,6 +69,13 @@ Future use for monitoring scan performance
 - **Columns:** id, timestamp, duration_seconds, devices_discovered, devices_changed, devices_gone, interfaces_scanned
 - **Index:** timestamp
 
+#### `topology_traces` (Network Map, v2.2.0)
+Latest traceroute hop chain per host, used to derive the network map
+- **Columns:** ip, mac, hops (JSON `[{ttl, ip, rtt_ms}]`), reached, method, collected_at, error
+- **Primary Key:** ip
+- **Updated:** Scheduled collection (hosts outside local subnets) and on-demand traces; pruned after 30 days
+- **See:** [NETWORK_MAP.md](NETWORK_MAP.md)
+
 ---
 
 ## Database #2: oui.db

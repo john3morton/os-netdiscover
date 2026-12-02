@@ -1,6 +1,6 @@
 # NetDiscover for OPNsense
 
-**Version:** 2.1.2  
+**Version:** 2.2.0  
 **Professional network device discovery and inventory management**
 
 ## Overview
@@ -16,12 +16,13 @@ NetDiscover is a comprehensive network device discovery and inventory system for
 - **On-demand port scanning** - Exhaustive 1-1000 port scans
 - **DHCP type detection** - Static, reserved, or dynamic IP classification
 - **Real-time updates** - Auto-refresh, live search, instant filtering
+- **Network map** - Interactive topology (gateway, VLANs, traceroute hops, Wi-Fi AP links) built from discovered devices; offline, no CDN
 
 ## Quick Start
 
 See **[docs/INSTALL_OPNSENSE.md](docs/INSTALL_OPNSENSE.md)** for installation on OPNsense 26.7+.
 
-Package name after build: `os-netdiscover-2.1.2.pkg`
+Package name after build: `os-netdiscover-2.2.0.pkg`
 
 ## Documentation
 
@@ -36,6 +37,7 @@ Complete documentation available in **[docs/](docs/)** folder:
 - [Database Architecture](docs/DATABASE_ARCHITECTURE.md)
 - [Status System](docs/DUAL_STATE_DESIGN.md)
 - [Device Fingerprinting](docs/DEVICE_FINGERPRINTING.md)
+- [Network Map](docs/NETWORK_MAP.md)
 - [OUI Database](docs/OUI_DATABASE.md)
 
 ## Features
@@ -69,6 +71,7 @@ Complete documentation available in **[docs/](docs/)** folder:
 - **Timeline graph** with clickable segments
 - **Bulk operations** (multi-select, tag, delete)
 - **On-demand port scanning**
+- **Network Map page** (Services > NetDiscover > Network Map): pan/zoom graph, node details, color/icon by type or tag, filters
 
 ### Data Management
 - **SQLite backend** (2 databases for performance)

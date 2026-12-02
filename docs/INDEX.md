@@ -14,6 +14,7 @@
 
 ## Feature Documentation
 - [OUI_DATABASE.md](OUI_DATABASE.md) - MAC vendor database management
+- [NETWORK_MAP.md](NETWORK_MAP.md) - Network map: traceroute collection, graph model, API, limits
 - [ALERTS_AND_TAGS.md](ALERTS_AND_TAGS.md) - Webhook alerts and auto-tags
 - [AP_SYSLOG_SETUP.md](AP_SYSLOG_SETUP.md) - Access-point syslog setup
 - [ROADMAP.md](ROADMAP.md) - Future enhancements and completed features
@@ -46,5 +47,5 @@ For the full version history, see [CHANGELOG.md](../CHANGELOG.md) in the repo ro
 
 ---
 
-**Current Version:** 2.1.2  
+**Current Version:** 2.2.0  
 **Documentation index updated:** 2026-10-21

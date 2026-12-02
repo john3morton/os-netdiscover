@@ -74,6 +74,12 @@ try:
 except ImportError:
     HAS_AUTO_TAGS = False
 
+try:
+    from topology import run_cycle_async as topology_cycle_async
+    HAS_TOPOLOGY = True
+except ImportError:
+    HAS_TOPOLOGY = False
+
 import argparse
 import json
 import os
@@ -2147,6 +2153,11 @@ def main():
         # Write to SQLite only (v1.1.2+)
         try:
             write_to_sqlite(snapshot_devices, snapshot_events)
+            if HAS_TOPOLOGY:
+                try:
+                    topology_cycle_async(DB_FILE)
+                except Exception as e:
+                    log_error(f"Topology cycle start error: {e}")
             if HAS_ALERTS and snapshot_events:
                 try:
                     send_alerts(snapshot_events[:50])

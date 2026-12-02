@@ -16,7 +16,7 @@ git clone https://github.com/john3morton/os-netdiscover.git netdiscover
 
 cd /usr/plugins/net-mgmt/netdiscover
 make package
-pkg add -f ./work/pkg/os-netdiscover-2.1.2.pkg
+pkg add -f ./work/pkg/os-netdiscover-2.2.0.pkg
 chmod 755 /usr/local/etc/rc.d/netdiscoverd /usr/local/opnsense/scripts/NetDiscover/*.py
 ```
 
@@ -40,7 +40,7 @@ ssh root@<firewall-host> "cd /usr/plugins/net-mgmt/netdiscover && make package"
 Then on the firewall:
 
 ```sh
-pkg add -f ./work/pkg/os-netdiscover-2.1.2.pkg
+pkg add -f ./work/pkg/os-netdiscover-2.2.0.pkg
 chmod 755 /usr/local/etc/rc.d/netdiscoverd /usr/local/opnsense/scripts/NetDiscover/*.py
 ```
 

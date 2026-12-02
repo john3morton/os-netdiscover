@@ -18,7 +18,7 @@ body:
     id: plugin-version
     attributes:
       label: NetDiscover / package version
-      placeholder: e.g. 2.1.2 (os-netdiscover-2.1.2.pkg)
+      placeholder: e.g. 2.2.0 (os-netdiscover-2.2.0.pkg)
     validations:
       required: true
   - type: textarea

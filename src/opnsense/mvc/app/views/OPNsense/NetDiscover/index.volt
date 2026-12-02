@@ -1,6 +1,6 @@
 <div class="content-box">
   <div class="pull-right">
-    <span class="label label-default" style="margin-right:8px;">v2.1.2</span>
+    <span class="label label-default" style="margin-right:8px;">v2.2.0</span>
     <button class="btn btn-xs btn-primary" id="btn_save"><i class="fa fa-save"></i> Save</button>
     <button class="btn btn-xs btn-default" id="btn_apply"><i class="fa fa-play"></i> Apply</button>
   </div>
@@ -16,6 +16,7 @@
     <li class="active"><a href="#tab_inv" role="tab" data-toggle="tab">Inventory</a></li>
     <li><a href="#tab_events" role="tab" data-toggle="tab">Recent Changes</a></li>
     <li><a href="#tab_settings" role="tab" data-toggle="tab">Settings</a></li>
+    <li class="pull-right"><a href="/ui/netdiscover/map"><i class="fa fa-sitemap"></i> Network Map</a></li>
   </ul>
 
   <div class="tab-content" style="margin-top:12px;">

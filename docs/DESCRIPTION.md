@@ -13,7 +13,7 @@
 ## Build / install
 See [INSTALL_OPNSENSE.md](INSTALL_OPNSENSE.md) for the supported OPNsense 26.7+ workflow (`make package` → `pkg add` → template reload).
 
-Package name example: `os-netdiscover-2.1.2.pkg` (version follows `Makefile` `PLUGIN_VERSION`).
+Package name example: `os-netdiscover-2.2.0.pkg` (version follows `Makefile` `PLUGIN_VERSION`).
 
 ## Enable & service control
 1. In UI: **Services → NetDiscover** → enable, adjust settings, **Save**, then **Apply**.

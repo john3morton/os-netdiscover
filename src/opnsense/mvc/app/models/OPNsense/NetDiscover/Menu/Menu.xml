@@ -3,6 +3,7 @@
   <Services>
     <NetDiscover VisibleName="NetDiscover" cssClass="fa fa-network-wired" order="140">
       <Inventory VisibleName="Inventory" url="/ui/netdiscover/" order="5"/>
+      <Map VisibleName="Network Map" url="/ui/netdiscover/map" order="6"/>
       <Changes VisibleName="Recent Changes" url="/ui/netdiscover/#changes" order="7"/>
       <Settings VisibleName="Settings" url="/ui/netdiscover/#settings" order="10"/>
     </NetDiscover>

@@ -37,6 +37,12 @@ jobs:
             php -l "$f"
           done < <(find src -name '*.php' -print0)
 
+      - name: JavaScript syntax (node --check)
+        run: |
+          set -euo pipefail
+          node --check src/opnsense/www/js/netdiscover/map.js
+          node --check src/opnsense/www/js/netdiscover/app.js
+
       - name: Unit tests
         run: python3 -m unittest discover -s tests -v
 
