@@ -4,7 +4,10 @@
     <NetDiscover>
       <page>services</page>
       <name>NetDiscover</name>
-      <url>/ui/netdiscover/</url>
+      <patterns>
+        <pattern>ui/netdiscover/*</pattern>
+        <pattern>api/netdiscover/*</pattern>
+      </patterns>
     </NetDiscover>
   </page>
 </acl>

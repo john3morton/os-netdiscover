@@ -122,6 +122,19 @@ CREATE TABLE IF NOT EXISTS scan_stats (
 
 CREATE INDEX IF NOT EXISTS idx_scan_stats_timestamp ON scan_stats(timestamp DESC);
 
+-- Traceroute hop chains for the network map (v2.2.0)
+CREATE TABLE IF NOT EXISTS topology_traces (
+    ip TEXT PRIMARY KEY,
+    mac TEXT,
+    hops TEXT, -- JSON array of {ttl, ip, rtt_ms}
+    reached INTEGER DEFAULT 0,
+    method TEXT, -- icmp|udp
+    collected_at INTEGER,
+    error TEXT
+);
+
+CREATE INDEX IF NOT EXISTS idx_topology_traces_time ON topology_traces(collected_at);
+
 -- View for joining devices with overrides
 DROP VIEW IF EXISTS devices_with_overrides;
 CREATE VIEW IF NOT EXISTS devices_with_overrides AS

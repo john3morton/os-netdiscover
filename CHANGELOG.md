@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.0 - Network Map
+- **Network Map page** (Services > NetDiscover > Network Map): interactive topology with the firewall at the center, interface/VLAN groups, router hops and hosts. Pan/zoom, click a node for details (IP/MAC/vendor/tags/path/traceroute), color and icon by type or tag, search and category/tag/state filters, radial/tree/force layouts. Cytoscape.js 3.35.0 is vendored (MIT, no CDN, works offline).
+- **Traceroute collection** (`topology.py`): hosts outside every directly connected subnet are traced on a schedule (daemon background thread, opt-out/tunable via `/var/db/netdiscover/topology.json`); any known host can be traced on demand. Hop chains are stored in the new `topology_traces` SQLite table.
+- **Derived graph**: gateway -> interface -> hop chain -> host edges, Wi-Fi AP -> client edges from existing AP association data, written to `/var/db/netdiscover/topology_graph.json` each scan cycle.
+- **API**: `GET /api/netdiscover/topology/graph`, `POST /api/netdiscover/topology/trace`, `POST /api/netdiscover/topology/refresh`.
+- Limits: traceroute shows L3 hops only (no switch/L2 topology); see [docs/NETWORK_MAP.md](docs/NETWORK_MAP.md).
+- ACL now covers `ui/netdiscover/*` and `api/netdiscover/*` explicitly.
+
 ## 2.1.2 - Stop Duplicate Recent-Change Rows
 - Events were re-inserted every scan from the in-memory ring buffer, so one offline/back/changed transition appeared many times.
 - Persist each event once and collapse existing duplicate rows on the next write.
